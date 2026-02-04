@@ -10,8 +10,8 @@ I am an enthusiastic ECE student with strong fundamentals in **electronics, circ
 
 ### Programming & Tools
 - Python, C, C++, Java  
-- MATLAB, R Studio,ALP programming 
-- Verilog HDL, Cadence,Cisco Packet Tracer
+- MATLAB, R Studio, ALP Programming  
+- Verilog HDL, Cadence, Cisco Packet Tracer
 
 ### Core Domains
 - Electronics & Circuit Design  
@@ -87,10 +87,11 @@ I am an enthusiastic ECE student with strong fundamentals in **electronics, circ
 ---
 
 ## 📫 Connect with Me
-- Email: nithujaaj@gmail.com
-- LinkedIn: https://linkedin.com/in/nithujaa-j-42a269293  
-- GitHub: https://github.com/nithujaa-10
-  
+- 📍 Location: Trichy, Tamil Nadu, India  
+- 📞 Phone: +91-93448-85848  
+- 📧 Email: nithujaaj@gmail.com  
+- 💼 LinkedIn: https://linkedin.com/in/nithujaa-j-42a269293  
+- 🧑‍💻 GitHub: https://github.com/nithujaa-10  
 
 ---
 
