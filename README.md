@@ -89,7 +89,7 @@ I am an enthusiastic ECE student with strong fundamentals in **electronics, circ
 ## 📫 Connect with Me
 - Email: nithujaaj@gmail.com
 - LinkedIn: https://linkedin.com/in/nithujaa-j-42a269293  
-- GitHub: 
+- GitHub: https://github.com/nithujaa-10
   
 
 ---
