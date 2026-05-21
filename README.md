@@ -95,4 +95,4 @@ I am an enthusiastic ECE student with strong fundamentals in **electronics, circ
 
 ---
 
-*Always open to collaboration, internships, and learning opportunities in core ECE domains.*
+*Always open to internships, and learning opportunities in core ECE domains.*
